@@ -1,5 +1,7 @@
 # 🕵️ HIDDEN FILE 404 — Mystery Puzzle Game
 
+> 🔗 **Live Website:** https://rg100152.github.io/HIDDEN-FILE-404/
+
 <p align="center">
   <img src="assets/ui/logo.png" alt="HIDDEN FILE 404 Logo" width="120">
 </p>
