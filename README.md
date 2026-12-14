@@ -13,7 +13,7 @@ pip install --break-system-packages flask
 python3 app.py
 ```
 
-Open http://127.0.0.1:5000
+Open (https://rg100152.github.io/HIDDEN-FILE-404/)
 
 ## Features
 
