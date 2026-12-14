@@ -1,7 +1,17 @@
 # 🕵️ HIDDEN FILE 404 — Mystery Puzzle Game
 
 <p align="center">
+  <img src="assets/ui/logo.png" alt="HIDDEN FILE 404 Logo" width="120">
+</p>
+
+<p align="center">
   <img src="banner.png" alt="HIDDEN FILE 404 Banner" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://rg100152.github.io/HIDDEN-FILE-404/">
+    <img src="https://img.shields.io/badge/🌐%20LIVE%20WEBSITE-rg100152.github.io%2FHIDDEN--FILE--404-00ff66?style=for-the-badge" alt="Live Website">
+  </a>
 </p>
 
 <p align="center">
