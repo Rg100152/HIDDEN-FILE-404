@@ -1,0 +1,12 @@
+{
+  "level_id": 15,
+  "title": "keypad_smudge",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-15/clue-main.jpg",
+  "answer": "HF404-015-CR9S",
+  "hints": [
+    "Look closely at the image for keypad smudge.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-16"
+}

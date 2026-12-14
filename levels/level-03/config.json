@@ -1,0 +1,12 @@
+{
+  "level_id": 3,
+  "title": "torn_polaroid",
+  "puzzle_type": "jigsaw",
+  "main_image": "levels/level-03/clue-main.jpg",
+  "answer": "HF404-003-B4F8",
+  "hints": [
+    "Look closely at the image for torn polaroid.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-04"
+}

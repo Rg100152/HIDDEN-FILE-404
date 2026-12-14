@@ -1,0 +1,12 @@
+{
+  "level_id": 21,
+  "title": "sliding_map",
+  "puzzle_type": "jigsaw",
+  "main_image": "levels/level-21/clue-main.jpg",
+  "answer": "HF404-021-FI0I",
+  "hints": [
+    "Look closely at the image for sliding map.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-22"
+}

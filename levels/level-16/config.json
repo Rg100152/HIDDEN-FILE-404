@@ -1,0 +1,12 @@
+{
+  "level_id": 16,
+  "title": "missing_book",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-16/clue-main.jpg",
+  "answer": "HF404-016-SM3B",
+  "hints": [
+    "Look closely at the image for missing book.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-17"
+}

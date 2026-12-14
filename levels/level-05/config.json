@@ -1,0 +1,12 @@
+{
+  "level_id": 5,
+  "title": "mirror_note",
+  "puzzle_type": "mirror_decode",
+  "main_image": "levels/level-05/clue-main.jpg",
+  "answer": "HF404-005-T0R9",
+  "hints": [
+    "Look closely at the image for mirror note.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-06"
+}

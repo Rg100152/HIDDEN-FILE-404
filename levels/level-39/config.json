@@ -1,0 +1,12 @@
+{
+  "level_id": 39,
+  "title": "passport_stamp",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-39/clue-main.jpg",
+  "answer": "HF404-039-RF5F",
+  "hints": [
+    "Look closely at the image for passport stamp.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-40"
+}

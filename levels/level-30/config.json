@@ -1,0 +1,12 @@
+{
+  "level_id": 30,
+  "title": "x_ray_briefcase",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-30/clue-main.jpg",
+  "answer": "HF404-030-VCH5",
+  "hints": [
+    "Look closely at the image for x ray briefcase.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-31"
+}

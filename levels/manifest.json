@@ -1,0 +1,802 @@
+[
+  {
+    "level_id": 1,
+    "id": "level-01",
+    "title": "the_locked_desktop",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-01/clue-main.jpg",
+    "next_level": "level-02"
+  },
+  {
+    "level_id": 2,
+    "id": "level-02",
+    "title": "uv_wall_trace",
+    "puzzle_type": "uv_light",
+    "main_image": "levels/level-02/clue-main.jpg",
+    "next_level": "level-03"
+  },
+  {
+    "level_id": 3,
+    "id": "level-03",
+    "title": "torn_polaroid",
+    "puzzle_type": "jigsaw",
+    "main_image": "levels/level-03/clue-main.jpg",
+    "next_level": "level-04"
+  },
+  {
+    "level_id": 4,
+    "id": "level-04",
+    "title": "dark_cctv_01",
+    "puzzle_type": "brightness_reveal",
+    "main_image": "levels/level-04/clue-main.jpg",
+    "next_level": "level-05"
+  },
+  {
+    "level_id": 5,
+    "id": "level-05",
+    "title": "mirror_note",
+    "puzzle_type": "mirror_decode",
+    "main_image": "levels/level-05/clue-main.jpg",
+    "next_level": "level-06"
+  },
+  {
+    "level_id": 6,
+    "id": "level-06",
+    "title": "spot_the_glitch",
+    "puzzle_type": "spot_difference",
+    "main_image": "levels/level-06/clue-main.jpg",
+    "next_level": "level-07"
+  },
+  {
+    "level_id": 7,
+    "id": "level-07",
+    "title": "zoom_the_eye",
+    "puzzle_type": "zoom_clue",
+    "main_image": "levels/level-07/clue-main.jpg",
+    "next_level": "level-08"
+  },
+  {
+    "level_id": 8,
+    "id": "level-08",
+    "title": "rotated_blueprint",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-08/clue-main.jpg",
+    "next_level": "level-09"
+  },
+  {
+    "level_id": 9,
+    "id": "level-09",
+    "title": "hidden_cursor",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-09/clue-main.jpg",
+    "next_level": "level-10"
+  },
+  {
+    "level_id": 10,
+    "id": "level-10",
+    "title": "red_filter_letter",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-10/clue-main.jpg",
+    "next_level": "level-11"
+  },
+  {
+    "level_id": 11,
+    "id": "level-11",
+    "title": "broken_clock",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-11/clue-main.jpg",
+    "next_level": "level-12"
+  },
+  {
+    "level_id": 12,
+    "id": "level-12",
+    "title": "shadow_key",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-12/clue-main.jpg",
+    "next_level": "level-13"
+  },
+  {
+    "level_id": 13,
+    "id": "level-13",
+    "title": "sticky_notes",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-13/clue-main.jpg",
+    "next_level": "level-14"
+  },
+  {
+    "level_id": 14,
+    "id": "level-14",
+    "title": "corrupted_qr",
+    "puzzle_type": "qr_scan",
+    "main_image": "levels/level-14/clue-main.jpg",
+    "next_level": "level-15"
+  },
+  {
+    "level_id": 15,
+    "id": "level-15",
+    "title": "keypad_smudge",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-15/clue-main.jpg",
+    "next_level": "level-16"
+  },
+  {
+    "level_id": 16,
+    "id": "level-16",
+    "title": "missing_book",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-16/clue-main.jpg",
+    "next_level": "level-17"
+  },
+  {
+    "level_id": 17,
+    "id": "level-17",
+    "title": "coffee_stain",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-17/clue-main.jpg",
+    "next_level": "level-18"
+  },
+  {
+    "level_id": 18,
+    "id": "level-18",
+    "title": "usb_label",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-18/clue-main.jpg",
+    "next_level": "level-19"
+  },
+  {
+    "level_id": 19,
+    "id": "level-19",
+    "title": "inverted_colors",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-19/clue-main.jpg",
+    "next_level": "level-20"
+  },
+  {
+    "level_id": 20,
+    "id": "level-20",
+    "title": "act1_firewall",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-20/clue-main.jpg",
+    "next_level": "level-21"
+  },
+  {
+    "level_id": 21,
+    "id": "level-21",
+    "title": "sliding_map",
+    "puzzle_type": "jigsaw",
+    "main_image": "levels/level-21/clue-main.jpg",
+    "next_level": "level-22"
+  },
+  {
+    "level_id": 22,
+    "id": "level-22",
+    "title": "exif_gps",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-22/clue-main.jpg",
+    "next_level": "level-23"
+  },
+  {
+    "level_id": 23,
+    "id": "level-23",
+    "title": "blue_lens_code",
+    "puzzle_type": "cipher",
+    "main_image": "levels/level-23/clue-main.jpg",
+    "next_level": "level-24"
+  },
+  {
+    "level_id": 24,
+    "id": "level-24",
+    "title": "overlapping_sheets",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-24/clue-main.jpg",
+    "next_level": "level-25"
+  },
+  {
+    "level_id": 25,
+    "id": "level-25",
+    "title": "morse_blinking",
+    "puzzle_type": "cipher",
+    "main_image": "levels/level-25/clue-main.jpg",
+    "next_level": "level-26"
+  },
+  {
+    "level_id": 26,
+    "id": "level-26",
+    "title": "receipt_math",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-26/clue-main.jpg",
+    "next_level": "level-27"
+  },
+  {
+    "level_id": 27,
+    "id": "level-27",
+    "title": "calendar_circle",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-27/clue-main.jpg",
+    "next_level": "level-28"
+  },
+  {
+    "level_id": 28,
+    "id": "level-28",
+    "title": "browser_tab_clue",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-28/clue-main.jpg",
+    "next_level": "level-29"
+  },
+  {
+    "level_id": 29,
+    "id": "level-29",
+    "title": "jigsaw_evidence",
+    "puzzle_type": "jigsaw",
+    "main_image": "levels/level-29/clue-main.jpg",
+    "next_level": "level-30"
+  },
+  {
+    "level_id": 30,
+    "id": "level-30",
+    "title": "x_ray_briefcase",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-30/clue-main.jpg",
+    "next_level": "level-31"
+  },
+  {
+    "level_id": 31,
+    "id": "level-31",
+    "title": "color_dots_404",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-31/clue-main.jpg",
+    "next_level": "level-32"
+  },
+  {
+    "level_id": 32,
+    "id": "level-32",
+    "title": "phone_pattern",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-32/clue-main.jpg",
+    "next_level": "level-33"
+  },
+  {
+    "level_id": 33,
+    "id": "level-33",
+    "title": "street_sign_zoom",
+    "puzzle_type": "zoom_clue",
+    "main_image": "levels/level-33/clue-main.jpg",
+    "next_level": "level-34"
+  },
+  {
+    "level_id": 34,
+    "id": "level-34",
+    "title": "binary_pixels",
+    "puzzle_type": "cipher",
+    "main_image": "levels/level-34/clue-main.jpg",
+    "next_level": "level-35"
+  },
+  {
+    "level_id": 35,
+    "id": "level-35",
+    "title": "painting_eyes",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-35/clue-main.jpg",
+    "next_level": "level-36"
+  },
+  {
+    "level_id": 36,
+    "id": "level-36",
+    "title": "deleted_chat",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-36/clue-main.jpg",
+    "next_level": "level-37"
+  },
+  {
+    "level_id": 37,
+    "id": "level-37",
+    "title": "wire_cut_diagram",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-37/clue-main.jpg",
+    "next_level": "level-38"
+  },
+  {
+    "level_id": 38,
+    "id": "level-38",
+    "title": "fingerprint_match",
+    "puzzle_type": "fingerprint_match",
+    "main_image": "levels/level-38/clue-main.jpg",
+    "next_level": "level-39"
+  },
+  {
+    "level_id": 39,
+    "id": "level-39",
+    "title": "passport_stamp",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-39/clue-main.jpg",
+    "next_level": "level-40"
+  },
+  {
+    "level_id": 40,
+    "id": "level-40",
+    "title": "act2_proxy_lock",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-40/clue-main.jpg",
+    "next_level": "level-41"
+  },
+  {
+    "level_id": 41,
+    "id": "level-41",
+    "title": "hex_color_wall",
+    "puzzle_type": "cipher",
+    "main_image": "levels/level-41/clue-main.jpg",
+    "next_level": "level-42"
+  },
+  {
+    "level_id": 42,
+    "id": "level-42",
+    "title": "maze_flashlight",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-42/clue-main.jpg",
+    "next_level": "level-43"
+  },
+  {
+    "level_id": 43,
+    "id": "level-43",
+    "title": "laser_mirrors",
+    "puzzle_type": "mirror_decode",
+    "main_image": "levels/level-43/clue-main.jpg",
+    "next_level": "level-44"
+  },
+  {
+    "level_id": 44,
+    "id": "level-44",
+    "title": "timeline_photos",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-44/clue-main.jpg",
+    "next_level": "level-45"
+  },
+  {
+    "level_id": 45,
+    "id": "level-45",
+    "title": "chess_checkmate",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-45/clue-main.jpg",
+    "next_level": "level-46"
+  },
+  {
+    "level_id": 46,
+    "id": "level-46",
+    "title": "barcode_repair",
+    "puzzle_type": "cipher",
+    "main_image": "levels/level-46/clue-main.jpg",
+    "next_level": "level-47"
+  },
+  {
+    "level_id": 47,
+    "id": "level-47",
+    "title": "thermal_footprint",
+    "puzzle_type": "brightness_reveal",
+    "main_image": "levels/level-47/clue-main.jpg",
+    "next_level": "level-48"
+  },
+  {
+    "level_id": 48,
+    "id": "level-48",
+    "title": "keyboard_wear",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-48/clue-main.jpg",
+    "next_level": "level-49"
+  },
+  {
+    "level_id": 49,
+    "id": "level-49",
+    "title": "cipher_wheel",
+    "puzzle_type": "cipher",
+    "main_image": "levels/level-49/clue-main.jpg",
+    "next_level": "level-50"
+  },
+  {
+    "level_id": 50,
+    "id": "level-50",
+    "title": "halfway_vault",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-50/clue-main.jpg",
+    "next_level": "level-51"
+  },
+  {
+    "level_id": 51,
+    "id": "level-51",
+    "title": "water_reflection",
+    "puzzle_type": "reflection_decode",
+    "main_image": "levels/level-51/clue-main.jpg",
+    "next_level": "level-52"
+  },
+  {
+    "level_id": 52,
+    "id": "level-52",
+    "title": "newspaper_cutout",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-52/clue-main.jpg",
+    "next_level": "level-53"
+  },
+  {
+    "level_id": 53,
+    "id": "level-53",
+    "title": "server_rack_leds",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-53/clue-main.jpg",
+    "next_level": "level-54"
+  },
+  {
+    "level_id": 54,
+    "id": "level-54",
+    "title": "map_triangulation",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-54/clue-main.jpg",
+    "next_level": "level-55"
+  },
+  {
+    "level_id": 55,
+    "id": "level-55",
+    "title": "roman_statue",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-55/clue-main.jpg",
+    "next_level": "level-56"
+  },
+  {
+    "level_id": 56,
+    "id": "level-56",
+    "title": "spot_the_fake",
+    "puzzle_type": "spot_difference",
+    "main_image": "levels/level-56/clue-main.jpg",
+    "next_level": "level-57"
+  },
+  {
+    "level_id": 57,
+    "id": "level-57",
+    "title": "gear_mechanism",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-57/clue-main.jpg",
+    "next_level": "level-58"
+  },
+  {
+    "level_id": 58,
+    "id": "level-58",
+    "title": "audio_waveform",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-58/clue-main.jpg",
+    "next_level": "level-59"
+  },
+  {
+    "level_id": 59,
+    "id": "level-59",
+    "title": "dark_room_develop",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-59/clue-main.jpg",
+    "next_level": "level-60"
+  },
+  {
+    "level_id": 60,
+    "id": "level-60",
+    "title": "act3_deep_node",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-60/clue-main.jpg",
+    "next_level": "level-61"
+  },
+  {
+    "level_id": 61,
+    "id": "level-61",
+    "title": "steganography_pixel",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-61/clue-main.jpg",
+    "next_level": "level-62"
+  },
+  {
+    "level_id": 62,
+    "id": "level-62",
+    "title": "multi_layer_uv",
+    "puzzle_type": "uv_light",
+    "main_image": "levels/level-62/clue-main.jpg",
+    "next_level": "level-63"
+  },
+  {
+    "level_id": 63,
+    "id": "level-63",
+    "title": "clock_timezone",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-63/clue-main.jpg",
+    "next_level": "level-64"
+  },
+  {
+    "level_id": 64,
+    "id": "level-64",
+    "title": "shredded_document",
+    "puzzle_type": "jigsaw",
+    "main_image": "levels/level-64/clue-main.jpg",
+    "next_level": "level-65"
+  },
+  {
+    "level_id": 65,
+    "id": "level-65",
+    "title": "constellation_grid",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-65/clue-main.jpg",
+    "next_level": "level-66"
+  },
+  {
+    "level_id": 66,
+    "id": "level-66",
+    "title": "sliding_4x4",
+    "puzzle_type": "jigsaw",
+    "main_image": "levels/level-66/clue-main.jpg",
+    "next_level": "level-67"
+  },
+  {
+    "level_id": 67,
+    "id": "level-67",
+    "title": "microfilm_zoom",
+    "puzzle_type": "zoom_clue",
+    "main_image": "levels/level-67/clue-main.jpg",
+    "next_level": "level-68"
+  },
+  {
+    "level_id": 68,
+    "id": "level-68",
+    "title": "rgb_channel_split",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-68/clue-main.jpg",
+    "next_level": "level-69"
+  },
+  {
+    "level_id": 69,
+    "id": "level-69",
+    "title": "alibi_photo_check",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-69/clue-main.jpg",
+    "next_level": "level-70"
+  },
+  {
+    "level_id": 70,
+    "id": "level-70",
+    "title": "pipe_flow_puzzle",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-70/clue-main.jpg",
+    "next_level": "level-71"
+  },
+  {
+    "level_id": 71,
+    "id": "level-71",
+    "title": "sudoku_symbols",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-71/clue-main.jpg",
+    "next_level": "level-72"
+  },
+  {
+    "level_id": 72,
+    "id": "level-72",
+    "title": "book_shelf_cipher",
+    "puzzle_type": "cipher",
+    "main_image": "levels/level-72/clue-main.jpg",
+    "next_level": "level-73"
+  },
+  {
+    "level_id": 73,
+    "id": "level-73",
+    "title": "cctv_blindspot",
+    "puzzle_type": "brightness_reveal",
+    "main_image": "levels/level-73/clue-main.jpg",
+    "next_level": "level-74"
+  },
+  {
+    "level_id": 74,
+    "id": "level-74",
+    "title": "braille_dots",
+    "puzzle_type": "cipher",
+    "main_image": "levels/level-74/clue-main.jpg",
+    "next_level": "level-75"
+  },
+  {
+    "level_id": 75,
+    "id": "level-75",
+    "title": "symbol_substitution",
+    "puzzle_type": "cipher",
+    "main_image": "levels/level-75/clue-main.jpg",
+    "next_level": "level-76"
+  },
+  {
+    "level_id": 76,
+    "id": "level-76",
+    "title": "double_exposure",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-76/clue-main.jpg",
+    "next_level": "level-77"
+  },
+  {
+    "level_id": 77,
+    "id": "level-77",
+    "title": "satellite_zoom",
+    "puzzle_type": "zoom_clue",
+    "main_image": "levels/level-77/clue-main.jpg",
+    "next_level": "level-78"
+  },
+  {
+    "level_id": 78,
+    "id": "level-78",
+    "title": "fuse_board_amp",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-78/clue-main.jpg",
+    "next_level": "level-79"
+  },
+  {
+    "level_id": 79,
+    "id": "level-79",
+    "title": "graffiti_layers",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-79/clue-main.jpg",
+    "next_level": "level-80"
+  },
+  {
+    "level_id": 80,
+    "id": "level-80",
+    "title": "act4_shadow_gate",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-80/clue-main.jpg",
+    "next_level": "level-81"
+  },
+  {
+    "level_id": 81,
+    "id": "level-81",
+    "title": "glitch_frame_01",
+    "puzzle_type": "spot_difference",
+    "main_image": "levels/level-81/clue-main.jpg",
+    "next_level": "level-82"
+  },
+  {
+    "level_id": 82,
+    "id": "level-82",
+    "title": "rotational_rings",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-82/clue-main.jpg",
+    "next_level": "level-83"
+  },
+  {
+    "level_id": 83,
+    "id": "level-83",
+    "title": "suspect_board",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-83/clue-main.jpg",
+    "next_level": "level-84"
+  },
+  {
+    "level_id": 84,
+    "id": "level-84",
+    "title": "hidden_file_header",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-84/clue-main.jpg",
+    "next_level": "level-85"
+  },
+  {
+    "level_id": 85,
+    "id": "level-85",
+    "title": "mirror_maze",
+    "puzzle_type": "mirror_decode",
+    "main_image": "levels/level-85/clue-main.jpg",
+    "next_level": "level-86"
+  },
+  {
+    "level_id": 86,
+    "id": "level-86",
+    "title": "chemical_formula",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-86/clue-main.jpg",
+    "next_level": "level-87"
+  },
+  {
+    "level_id": 87,
+    "id": "level-87",
+    "title": "typewriter_ribbon",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-87/clue-main.jpg",
+    "next_level": "level-88"
+  },
+  {
+    "level_id": 88,
+    "id": "level-88",
+    "title": "perspective_illusion",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-88/clue-main.jpg",
+    "next_level": "level-89"
+  },
+  {
+    "level_id": 89,
+    "id": "level-89",
+    "title": "encrypted_qr_grid",
+    "puzzle_type": "qr_scan",
+    "main_image": "levels/level-89/clue-main.jpg",
+    "next_level": "level-90"
+  },
+  {
+    "level_id": 90,
+    "id": "level-90",
+    "title": "countdown_circuit",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-90/clue-main.jpg",
+    "next_level": "level-91"
+  },
+  {
+    "level_id": 91,
+    "id": "level-91",
+    "title": "old_floppy_label",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-91/clue-main.jpg",
+    "next_level": "level-92"
+  },
+  {
+    "level_id": 92,
+    "id": "level-92",
+    "title": "shadow_puppet_word",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-92/clue-main.jpg",
+    "next_level": "level-93"
+  },
+  {
+    "level_id": 93,
+    "id": "level-93",
+    "title": "network_topology",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-93/clue-main.jpg",
+    "next_level": "level-94"
+  },
+  {
+    "level_id": 94,
+    "id": "level-94",
+    "title": "invisible_ink_heat",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-94/clue-main.jpg",
+    "next_level": "level-95"
+  },
+  {
+    "level_id": 95,
+    "id": "level-95",
+    "title": "five_clues_one_lock",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-95/clue-main.jpg",
+    "next_level": "level-96"
+  },
+  {
+    "level_id": 96,
+    "id": "level-96",
+    "title": "deep_web_onion",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-96/clue-main.jpg",
+    "next_level": "level-97"
+  },
+  {
+    "level_id": 97,
+    "id": "level-97",
+    "title": "the_architect_face",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-97/clue-main.jpg",
+    "next_level": "level-98"
+  },
+  {
+    "level_id": 98,
+    "id": "level-98",
+    "title": "system_override",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-98/clue-main.jpg",
+    "next_level": "level-99"
+  },
+  {
+    "level_id": 99,
+    "id": "level-99",
+    "title": "file_404_decrypted",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-99/clue-main.jpg",
+    "next_level": "level-100"
+  },
+  {
+    "level_id": 100,
+    "id": "level-100",
+    "title": "the_final_truth",
+    "puzzle_type": "mystery_image",
+    "main_image": "levels/level-100/clue-main.jpg",
+    "next_level": null
+  }
+]

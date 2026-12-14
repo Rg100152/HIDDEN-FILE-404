@@ -1,0 +1,12 @@
+{
+  "level_id": 51,
+  "title": "water_reflection",
+  "puzzle_type": "reflection_decode",
+  "main_image": "levels/level-51/clue-main.jpg",
+  "answer": "HF404-051-69Q6",
+  "hints": [
+    "Look closely at the image for water reflection.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-52"
+}

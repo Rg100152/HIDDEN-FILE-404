@@ -1,0 +1,12 @@
+{
+  "level_id": 61,
+  "title": "steganography_pixel",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-61/clue-main.jpg",
+  "answer": "HF404-061-9C89",
+  "hints": [
+    "Look closely at the image for steganography pixel.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-62"
+}

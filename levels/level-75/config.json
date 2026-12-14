@@ -1,0 +1,12 @@
+{
+  "level_id": 75,
+  "title": "symbol_substitution",
+  "puzzle_type": "cipher",
+  "main_image": "levels/level-75/clue-main.jpg",
+  "answer": "HF404-075-3XAL",
+  "hints": [
+    "Look closely at the image for symbol substitution.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-76"
+}

@@ -1,0 +1,12 @@
+{
+  "level_id": 60,
+  "title": "act3_deep_node",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-60/clue-main.jpg",
+  "answer": "HF404-060-FTPK",
+  "hints": [
+    "Look closely at the image for act3 deep node.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-61"
+}

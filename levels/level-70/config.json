@@ -1,0 +1,12 @@
+{
+  "level_id": 70,
+  "title": "pipe_flow_puzzle",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-70/clue-main.jpg",
+  "answer": "HF404-070-3H2I",
+  "hints": [
+    "Look closely at the image for pipe flow puzzle.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-71"
+}

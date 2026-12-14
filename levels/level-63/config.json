@@ -1,0 +1,12 @@
+{
+  "level_id": 63,
+  "title": "clock_timezone",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-63/clue-main.jpg",
+  "answer": "HF404-063-GYEY",
+  "hints": [
+    "Look closely at the image for clock timezone.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-64"
+}

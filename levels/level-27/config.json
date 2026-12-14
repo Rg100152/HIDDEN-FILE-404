@@ -1,0 +1,12 @@
+{
+  "level_id": 27,
+  "title": "calendar_circle",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-27/clue-main.jpg",
+  "answer": "HF404-027-JC5A",
+  "hints": [
+    "Look closely at the image for calendar circle.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-28"
+}

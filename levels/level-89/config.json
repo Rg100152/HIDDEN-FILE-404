@@ -1,0 +1,12 @@
+{
+  "level_id": 89,
+  "title": "encrypted_qr_grid",
+  "puzzle_type": "qr_scan",
+  "main_image": "levels/level-89/clue-main.jpg",
+  "answer": "HF404-089-W2OF",
+  "hints": [
+    "Look closely at the image for encrypted qr grid.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-90"
+}

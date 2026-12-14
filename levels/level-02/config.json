@@ -1,0 +1,12 @@
+{
+  "level_id": 2,
+  "title": "uv_wall_trace",
+  "puzzle_type": "uv_light",
+  "main_image": "levels/level-02/clue-main.jpg",
+  "answer": "HF404-002-GVIZ",
+  "hints": [
+    "Look closely at the image for uv wall trace.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-03"
+}

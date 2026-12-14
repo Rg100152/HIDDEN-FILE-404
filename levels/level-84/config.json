@@ -1,0 +1,12 @@
+{
+  "level_id": 84,
+  "title": "hidden_file_header",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-84/clue-main.jpg",
+  "answer": "HF404-084-7WFP",
+  "hints": [
+    "Look closely at the image for hidden file header.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-85"
+}

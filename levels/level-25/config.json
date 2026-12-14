@@ -1,0 +1,12 @@
+{
+  "level_id": 25,
+  "title": "morse_blinking",
+  "puzzle_type": "cipher",
+  "main_image": "levels/level-25/clue-main.jpg",
+  "answer": "HF404-025-F2XX",
+  "hints": [
+    "Look closely at the image for morse blinking.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-26"
+}

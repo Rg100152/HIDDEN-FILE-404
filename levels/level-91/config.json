@@ -1,0 +1,12 @@
+{
+  "level_id": 91,
+  "title": "old_floppy_label",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-91/clue-main.jpg",
+  "answer": "HF404-091-JVLP",
+  "hints": [
+    "Look closely at the image for old floppy label.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-92"
+}

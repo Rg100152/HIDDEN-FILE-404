@@ -1,0 +1,12 @@
+{
+  "level_id": 85,
+  "title": "mirror_maze",
+  "puzzle_type": "mirror_decode",
+  "main_image": "levels/level-85/clue-main.jpg",
+  "answer": "HF404-085-OUEK",
+  "hints": [
+    "Look closely at the image for mirror maze.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-86"
+}

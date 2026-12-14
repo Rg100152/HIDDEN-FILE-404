@@ -1,0 +1,12 @@
+{
+  "level_id": 64,
+  "title": "shredded_document",
+  "puzzle_type": "jigsaw",
+  "main_image": "levels/level-64/clue-main.jpg",
+  "answer": "HF404-064-T6D2",
+  "hints": [
+    "Look closely at the image for shredded document.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-65"
+}

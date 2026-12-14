@@ -1,0 +1,12 @@
+{
+  "level_id": 38,
+  "title": "fingerprint_match",
+  "puzzle_type": "fingerprint_match",
+  "main_image": "levels/level-38/clue-main.jpg",
+  "answer": "HF404-038-03K5",
+  "hints": [
+    "Look closely at the image for fingerprint match.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-39"
+}

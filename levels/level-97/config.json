@@ -1,0 +1,12 @@
+{
+  "level_id": 97,
+  "title": "the_architect_face",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-97/clue-main.jpg",
+  "answer": "HF404-097-Z6GI",
+  "hints": [
+    "Look closely at the image for the architect face.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-98"
+}

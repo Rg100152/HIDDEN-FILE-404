@@ -1,0 +1,12 @@
+{
+  "level_id": 56,
+  "title": "spot_the_fake",
+  "puzzle_type": "spot_difference",
+  "main_image": "levels/level-56/clue-main.jpg",
+  "answer": "HF404-056-Y8EZ",
+  "hints": [
+    "Look closely at the image for spot the fake.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-57"
+}

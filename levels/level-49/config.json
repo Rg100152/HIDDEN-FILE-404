@@ -1,0 +1,12 @@
+{
+  "level_id": 49,
+  "title": "cipher_wheel",
+  "puzzle_type": "cipher",
+  "main_image": "levels/level-49/clue-main.jpg",
+  "answer": "HF404-049-4OHY",
+  "hints": [
+    "Look closely at the image for cipher wheel.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-50"
+}

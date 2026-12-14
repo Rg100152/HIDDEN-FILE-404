@@ -1,0 +1,12 @@
+{
+  "level_id": 96,
+  "title": "deep_web_onion",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-96/clue-main.jpg",
+  "answer": "HF404-096-OCTY",
+  "hints": [
+    "Look closely at the image for deep web onion.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-97"
+}

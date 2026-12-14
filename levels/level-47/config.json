@@ -1,0 +1,12 @@
+{
+  "level_id": 47,
+  "title": "thermal_footprint",
+  "puzzle_type": "brightness_reveal",
+  "main_image": "levels/level-47/clue-main.jpg",
+  "answer": "HF404-047-USY0",
+  "hints": [
+    "Look closely at the image for thermal footprint.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-48"
+}

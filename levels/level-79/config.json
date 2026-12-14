@@ -1,0 +1,12 @@
+{
+  "level_id": 79,
+  "title": "graffiti_layers",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-79/clue-main.jpg",
+  "answer": "HF404-079-T93T",
+  "hints": [
+    "Look closely at the image for graffiti layers.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-80"
+}

@@ -1,0 +1,12 @@
+{
+  "level_id": 26,
+  "title": "receipt_math",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-26/clue-main.jpg",
+  "answer": "HF404-026-C1X6",
+  "hints": [
+    "Look closely at the image for receipt math.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-27"
+}

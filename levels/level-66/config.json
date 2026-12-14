@@ -1,0 +1,12 @@
+{
+  "level_id": 66,
+  "title": "sliding_4x4",
+  "puzzle_type": "jigsaw",
+  "main_image": "levels/level-66/clue-main.jpg",
+  "answer": "HF404-066-SG42",
+  "hints": [
+    "Look closely at the image for sliding 4x4.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-67"
+}

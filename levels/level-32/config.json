@@ -1,0 +1,12 @@
+{
+  "level_id": 32,
+  "title": "phone_pattern",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-32/clue-main.jpg",
+  "answer": "HF404-032-A3NO",
+  "hints": [
+    "Look closely at the image for phone pattern.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-33"
+}

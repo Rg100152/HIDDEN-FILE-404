@@ -1,0 +1,12 @@
+{
+  "level_id": 14,
+  "title": "corrupted_qr",
+  "puzzle_type": "qr_scan",
+  "main_image": "levels/level-14/clue-main.jpg",
+  "answer": "HF404-014-41HG",
+  "hints": [
+    "Look closely at the image for corrupted qr.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-15"
+}

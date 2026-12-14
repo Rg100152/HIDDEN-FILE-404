@@ -1,0 +1,12 @@
+{
+  "level_id": 78,
+  "title": "fuse_board_amp",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-78/clue-main.jpg",
+  "answer": "HF404-078-3VLI",
+  "hints": [
+    "Look closely at the image for fuse board amp.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-79"
+}

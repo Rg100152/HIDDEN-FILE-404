@@ -1,0 +1,12 @@
+{
+  "level_id": 76,
+  "title": "double_exposure",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-76/clue-main.jpg",
+  "answer": "HF404-076-VM95",
+  "hints": [
+    "Look closely at the image for double exposure.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-77"
+}

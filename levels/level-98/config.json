@@ -1,0 +1,12 @@
+{
+  "level_id": 98,
+  "title": "system_override",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-98/clue-main.jpg",
+  "answer": "HF404-098-93DK",
+  "hints": [
+    "Look closely at the image for system override.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-99"
+}

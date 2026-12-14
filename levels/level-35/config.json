@@ -1,0 +1,12 @@
+{
+  "level_id": 35,
+  "title": "painting_eyes",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-35/clue-main.jpg",
+  "answer": "HF404-035-X141",
+  "hints": [
+    "Look closely at the image for painting eyes.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-36"
+}

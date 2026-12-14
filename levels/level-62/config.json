@@ -1,0 +1,12 @@
+{
+  "level_id": 62,
+  "title": "multi_layer_uv",
+  "puzzle_type": "uv_light",
+  "main_image": "levels/level-62/clue-main.jpg",
+  "answer": "HF404-062-FVXA",
+  "hints": [
+    "Look closely at the image for multi layer uv.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-63"
+}

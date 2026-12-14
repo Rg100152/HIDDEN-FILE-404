@@ -1,0 +1,12 @@
+{
+  "level_id": 29,
+  "title": "jigsaw_evidence",
+  "puzzle_type": "jigsaw",
+  "main_image": "levels/level-29/clue-main.jpg",
+  "answer": "HF404-029-JAPG",
+  "hints": [
+    "Look closely at the image for jigsaw evidence.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-30"
+}

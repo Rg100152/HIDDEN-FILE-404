@@ -1,0 +1,12 @@
+{
+  "level_id": 90,
+  "title": "countdown_circuit",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-90/clue-main.jpg",
+  "answer": "HF404-090-RWCJ",
+  "hints": [
+    "Look closely at the image for countdown circuit.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-91"
+}

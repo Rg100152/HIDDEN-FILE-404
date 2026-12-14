@@ -1,0 +1,12 @@
+{
+  "level_id": 82,
+  "title": "rotational_rings",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-82/clue-main.jpg",
+  "answer": "HF404-082-56TF",
+  "hints": [
+    "Look closely at the image for rotational rings.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-83"
+}

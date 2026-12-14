@@ -1,0 +1,12 @@
+{
+  "level_id": 59,
+  "title": "dark_room_develop",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-59/clue-main.jpg",
+  "answer": "HF404-059-RU3P",
+  "hints": [
+    "Look closely at the image for dark room develop.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-60"
+}

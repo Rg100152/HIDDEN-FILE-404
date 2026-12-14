@@ -1,0 +1,12 @@
+{
+  "level_id": 73,
+  "title": "cctv_blindspot",
+  "puzzle_type": "brightness_reveal",
+  "main_image": "levels/level-73/clue-main.jpg",
+  "answer": "HF404-073-5B3A",
+  "hints": [
+    "Look closely at the image for cctv blindspot.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-74"
+}

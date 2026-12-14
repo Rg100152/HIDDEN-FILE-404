@@ -1,0 +1,12 @@
+{
+  "level_id": 24,
+  "title": "overlapping_sheets",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-24/clue-main.jpg",
+  "answer": "HF404-024-741R",
+  "hints": [
+    "Look closely at the image for overlapping sheets.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-25"
+}

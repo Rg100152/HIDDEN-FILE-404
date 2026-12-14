@@ -1,0 +1,12 @@
+{
+  "level_id": 72,
+  "title": "book_shelf_cipher",
+  "puzzle_type": "cipher",
+  "main_image": "levels/level-72/clue-main.jpg",
+  "answer": "HF404-072-404G",
+  "hints": [
+    "Look closely at the image for book shelf cipher.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-73"
+}

@@ -1,0 +1,12 @@
+{
+  "level_id": 43,
+  "title": "laser_mirrors",
+  "puzzle_type": "mirror_decode",
+  "main_image": "levels/level-43/clue-main.jpg",
+  "answer": "HF404-043-PJG9",
+  "hints": [
+    "Look closely at the image for laser mirrors.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-44"
+}

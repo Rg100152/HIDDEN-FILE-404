@@ -1,0 +1,12 @@
+{
+  "level_id": 77,
+  "title": "satellite_zoom",
+  "puzzle_type": "zoom_clue",
+  "main_image": "levels/level-77/clue-main.jpg",
+  "answer": "HF404-077-U5JE",
+  "hints": [
+    "Look closely at the image for satellite zoom.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-78"
+}

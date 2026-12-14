@@ -1,0 +1,12 @@
+{
+  "level_id": 33,
+  "title": "street_sign_zoom",
+  "puzzle_type": "zoom_clue",
+  "main_image": "levels/level-33/clue-main.jpg",
+  "answer": "HF404-033-ZBQJ",
+  "hints": [
+    "Look closely at the image for street sign zoom.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-34"
+}

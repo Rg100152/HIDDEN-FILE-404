@@ -1,0 +1,12 @@
+{
+  "level_id": 48,
+  "title": "keyboard_wear",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-48/clue-main.jpg",
+  "answer": "HF404-048-FJ9T",
+  "hints": [
+    "Look closely at the image for keyboard wear.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-49"
+}

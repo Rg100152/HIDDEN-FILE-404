@@ -1,0 +1,12 @@
+{
+  "level_id": 50,
+  "title": "halfway_vault",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-50/clue-main.jpg",
+  "answer": "HF404-050-ZGJG",
+  "hints": [
+    "Look closely at the image for halfway vault.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-51"
+}

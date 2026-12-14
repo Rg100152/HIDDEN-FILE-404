@@ -1,0 +1,12 @@
+{
+  "level_id": 67,
+  "title": "microfilm_zoom",
+  "puzzle_type": "zoom_clue",
+  "main_image": "levels/level-67/clue-main.jpg",
+  "answer": "HF404-067-NTGK",
+  "hints": [
+    "Look closely at the image for microfilm zoom.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-68"
+}

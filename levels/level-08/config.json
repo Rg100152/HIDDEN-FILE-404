@@ -1,0 +1,12 @@
+{
+  "level_id": 8,
+  "title": "rotated_blueprint",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-08/clue-main.jpg",
+  "answer": "HF404-008-1K9Y",
+  "hints": [
+    "Look closely at the image for rotated blueprint.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-09"
+}

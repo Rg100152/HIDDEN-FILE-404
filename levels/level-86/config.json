@@ -1,0 +1,12 @@
+{
+  "level_id": 86,
+  "title": "chemical_formula",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-86/clue-main.jpg",
+  "answer": "HF404-086-FP5V",
+  "hints": [
+    "Look closely at the image for chemical formula.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-87"
+}

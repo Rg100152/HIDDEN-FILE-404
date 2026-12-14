@@ -1,0 +1,12 @@
+{
+  "level_id": 81,
+  "title": "glitch_frame_01",
+  "puzzle_type": "spot_difference",
+  "main_image": "levels/level-81/clue-main.jpg",
+  "answer": "HF404-081-GN95",
+  "hints": [
+    "Look closely at the image for glitch frame 01.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-82"
+}

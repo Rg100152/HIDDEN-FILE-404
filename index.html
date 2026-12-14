@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIDDEN FILE 404</title>
+  <link rel="icon" type="image/png" href="assets/ui/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="scanlines"></div>
+  <div id="flash-overlay"></div>
+
+  <header id="topbar">
+    <div class="tb-left">
+      <div class="keyhole">⚿</div>
+      <div class="title-block">
+        <div class="title">HIDDEN FILE 404</div>
+        <div class="subtitle">STATUS: ONLINE // ENCRYPTED</div>
+      </div>
+    </div>
+    <div class="tb-center">
+      <div class="level-ind" id="level-ind">LEVEL 01 / 100</div>
+      <div class="act-label" id="act-label">[ ACT I: THE LOCKED ROOM ]</div>
+    </div>
+    <div class="tb-right">
+      <div class="timer" id="timer">00:00:00</div>
+      <button class="icon-btn" id="btn-sound" title="Sound">🔊</button>
+      <button class="icon-btn" id="btn-settings" title="Settings">⚙</button>
+    </div>
+  </header>
+
+  <main id="layout">
+    <aside id="sidebar-left" class="panel">
+      <div class="panel-title">FILE EXPLORER</div>
+      <div id="file-list" class="file-list"></div>
+    </aside>
+
+    <section id="viewport" class="panel">
+      <div class="panel-title">PUZZLE CANVAS</div>
+      <div class="canvas-toolbar">
+        <button id="btn-uv" class="tool-btn active">UV</button>
+        <button id="btn-bc" class="tool-btn">B/C</button>
+        <button id="btn-zoom" class="tool-btn">ZOOM</button>
+        <button id="btn-jigsaw" class="tool-btn">JIGSAW</button>
+        <button id="btn-tiles" class="tool-btn">TILES</button>
+        <div id="bc-sliders" class="bc-sliders" style="display:none">
+          <label>Bright <input type="range" id="brightness" min="50" max="250" value="100"></label>
+          <label>Contrast <input type="range" id="contrast" min="50" max="250" value="100"></label>
+        </div>
+      </div>
+      <div id="canvas-wrap" class="canvas-wrap">
+        <img id="clue-img" src="" alt="clue">
+        <div id="hidden-layer" class="hidden-layer"></div>
+        <div id="uv-cursor" class="uv-cursor"></div>
+        <div id="zoom-lens" class="zoom-lens"></div>
+        <div id="fallback-gfx" class="fallback-gfx" style="display:none"></div>
+      </div>
+    </section>
+
+    <aside id="sidebar-right" class="panel">
+      <div class="panel-title">TERMINAL // EVIDENCE DECRYPTION</div>
+      <div class="term-body">
+        <div class="source" id="source">SOURCE: FILE_01.DAT</div>
+        <div class="puzzle-info" id="puzzle-info">TYPE: MYSTERY_IMAGE</div>
+        <div class="passcode-box">
+          <label>ENTER PASSCODE</label>
+          <input type="text" id="passcode" placeholder="ENTER PASSCODE" autocomplete="off">
+        </div>
+        <button id="btn-decrypt" class="decrypt-btn">DECRYPT</button>
+        <div id="feedback" class="feedback"></div>
+        <div class="hints-box">
+          <button id="btn-hints" class="hints-toggle">HINTS (0/0) ▾</button>
+          <div id="hints-content" class="hints-content"></div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer id="statusbar">
+    <span>CIPHER DECODER</span>
+    <span>//</span>
+    <span>PACKET LOSS: 0%</span>
+    <span>//</span>
+    <span>NODE 127.0.0.1</span>
+    <span>//</span>
+    <span>REVEAL HINT [F1]</span>
+  </footer>
+
+  <div id="settings-modal" class="modal" style="display:none">
+    <div class="modal-card">
+      <h3>SETTINGS</h3>
+      <p>Reset all progress and timer?</p>
+      <div class="modal-actions">
+        <button id="btn-reset" class="decrypt-btn">RESET PROGRESS</button>
+        <button id="btn-close-settings" class="icon-btn" style="width:auto;padding:0 12px">CLOSE</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

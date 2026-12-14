@@ -1,0 +1,12 @@
+{
+  "level_id": 41,
+  "title": "hex_color_wall",
+  "puzzle_type": "cipher",
+  "main_image": "levels/level-41/clue-main.jpg",
+  "answer": "HF404-041-4MSJ",
+  "hints": [
+    "Look closely at the image for hex color wall.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-42"
+}

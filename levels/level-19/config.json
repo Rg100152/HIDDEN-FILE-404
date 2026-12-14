@@ -1,0 +1,12 @@
+{
+  "level_id": 19,
+  "title": "inverted_colors",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-19/clue-main.jpg",
+  "answer": "HF404-019-OK0M",
+  "hints": [
+    "Look closely at the image for inverted colors.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-20"
+}

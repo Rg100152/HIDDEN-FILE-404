@@ -1,0 +1,12 @@
+{
+  "level_id": 68,
+  "title": "rgb_channel_split",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-68/clue-main.jpg",
+  "answer": "HF404-068-5ZUW",
+  "hints": [
+    "Look closely at the image for rgb channel split.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-69"
+}

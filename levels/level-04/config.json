@@ -1,0 +1,12 @@
+{
+  "level_id": 4,
+  "title": "dark_cctv_01",
+  "puzzle_type": "brightness_reveal",
+  "main_image": "levels/level-04/clue-main.jpg",
+  "answer": "HF404-004-LLMJ",
+  "hints": [
+    "Look closely at the image for dark cctv 01.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-05"
+}

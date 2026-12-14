@@ -1,0 +1,12 @@
+{
+  "level_id": 100,
+  "title": "the_final_truth",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-100/clue-main.jpg",
+  "answer": "HF404-100-MO0Q",
+  "hints": [
+    "Look closely at the image for the final truth.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": null
+}

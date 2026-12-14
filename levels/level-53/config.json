@@ -1,0 +1,12 @@
+{
+  "level_id": 53,
+  "title": "server_rack_leds",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-53/clue-main.jpg",
+  "answer": "HF404-053-SNAK",
+  "hints": [
+    "Look closely at the image for server rack leds.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-54"
+}

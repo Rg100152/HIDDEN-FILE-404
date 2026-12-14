@@ -1,0 +1,12 @@
+{
+  "level_id": 37,
+  "title": "wire_cut_diagram",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-37/clue-main.jpg",
+  "answer": "HF404-037-LW2U",
+  "hints": [
+    "Look closely at the image for wire cut diagram.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-38"
+}

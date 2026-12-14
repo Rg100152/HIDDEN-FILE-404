@@ -1,0 +1,12 @@
+{
+  "level_id": 20,
+  "title": "act1_firewall",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-20/clue-main.jpg",
+  "answer": "HF404-020-4N0E",
+  "hints": [
+    "Look closely at the image for act1 firewall.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-21"
+}

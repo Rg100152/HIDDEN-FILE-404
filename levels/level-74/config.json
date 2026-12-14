@@ -1,0 +1,12 @@
+{
+  "level_id": 74,
+  "title": "braille_dots",
+  "puzzle_type": "cipher",
+  "main_image": "levels/level-74/clue-main.jpg",
+  "answer": "HF404-074-960C",
+  "hints": [
+    "Look closely at the image for braille dots.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-75"
+}

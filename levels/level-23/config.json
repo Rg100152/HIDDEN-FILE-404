@@ -1,0 +1,12 @@
+{
+  "level_id": 23,
+  "title": "blue_lens_code",
+  "puzzle_type": "cipher",
+  "main_image": "levels/level-23/clue-main.jpg",
+  "answer": "HF404-023-447Y",
+  "hints": [
+    "Look closely at the image for blue lens code.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-24"
+}

@@ -1,0 +1,12 @@
+{
+  "level_id": 36,
+  "title": "deleted_chat",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-36/clue-main.jpg",
+  "answer": "HF404-036-0C0I",
+  "hints": [
+    "Look closely at the image for deleted chat.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-37"
+}

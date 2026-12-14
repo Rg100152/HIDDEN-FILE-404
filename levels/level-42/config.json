@@ -1,0 +1,12 @@
+{
+  "level_id": 42,
+  "title": "maze_flashlight",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-42/clue-main.jpg",
+  "answer": "HF404-042-AP5I",
+  "hints": [
+    "Look closely at the image for maze flashlight.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-43"
+}

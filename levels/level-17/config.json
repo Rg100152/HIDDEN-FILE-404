@@ -1,0 +1,12 @@
+{
+  "level_id": 17,
+  "title": "coffee_stain",
+  "puzzle_type": "mystery_image",
+  "main_image": "levels/level-17/clue-main.jpg",
+  "answer": "HF404-017-F9FQ",
+  "hints": [
+    "Look closely at the image for coffee stain.",
+    "The answer is hidden in plain sight."
+  ],
+  "next_level": "level-18"
+}
